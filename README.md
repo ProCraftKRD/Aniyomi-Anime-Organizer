@@ -42,7 +42,7 @@ When downloading anime episodes in bulk through Aniyomi using 1DM as the externa
 
 ## Installation
 
-1. Download `anime_organizer.sh` from this repository
+1. Download `aniyomi-anime-organizer.sh` from this repository
 2. Save it to any location on your device (e.g., `/storage/emulated/0/Download/`)
 3. Remember the file location for later execution
 
@@ -103,7 +103,7 @@ When downloading anime episodes in bulk through Aniyomi using 1DM as the externa
 
 1. Open **MT Manager**
 2. Navigate to the script location
-3. Tap on `anime_organizer.sh`
+3. Tap on `aniyomi-anime-organizer.sh`
 4. Select **"Execute"**
 5. Wait for completion
 
@@ -204,7 +204,7 @@ Death Note-Episode 1.mp4        (no spaces around dash)
 **Language:** Shell Script (POSIX-compatible)  
 **Execution Environment:** Android shell via MT Manager  
 **Performance:** ~3-5 seconds to index 100 videos  
-**Matching Algorithm:** O(1) hash-table lookup  
+**Matching Algorithm:** O(n) linear index lookup via `grep`  
 
 **Key Features:**
 - Fast video indexing with optimized search
